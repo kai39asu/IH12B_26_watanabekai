@@ -1,0 +1,13 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+local_data/
+.env
+.env.*
+*.PublishSettings
+*.publishsettings
+*.pubxml
+*.db
+*.sqlite*
+requirements-private.md
